@@ -471,4 +471,4 @@ typedef struct {
 
 ## Units without a port
 
-`biquad`, `clamp`, `clamp-average`, `clamp-debounce`, `crc16`, `crc32`, `debounce`, `dht`, `ema`, `fir`, `fixed-sqrt`, `gamma-lut`, `hysteresis`, `ir-capture`, `ir-nec-decode`, `key-fsm`, `mean`, `median`, `modbus-rtu`, `moving-average`, `pid`, `pir`, `ring-buffer`, `rotary-encoder`, `trimmed-mean`, `weighted-average`
+`biquad`, `clamp`, `clamp-average`, `clamp-debounce`, `crc16`, `crc32`, `debounce`, `dht`, `ema`, `fir`, `fixed-sqrt`, `gamma-lut`, `hysteresis`, `ir-capture`, `ir-nec-decode`, `key-fsm`, `mean`, `median`, `modbus-rtu`, `moving-average`, `pid`, `ring-buffer`, `rotary-encoder`, `trimmed-mean`, `weighted-average`

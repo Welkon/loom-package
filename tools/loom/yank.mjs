@@ -19,11 +19,11 @@ const git = (...parts) => {
 
 if (check) {
   const known = new Set();
-  for (const unit of manifest.units) {
-    known.add(`${unit.id}@${unit.version}`);
-    for (const tag of git("tag", "-l", `unit/${unit.id}/v*`).split("\n")) {
-      if (tag) known.add(tag.replace(/^unit\/(.*)\/v/, "$1@"));
-    }
+  for (const unit of manifest.units) known.add(`${unit.id}@${unit.version}`);
+  // A retired unit leaves the manifest but keeps its tag, and that tag is what
+  // makes its yanked entry a fact rather than a typo.
+  for (const tag of git("tag", "-l", "unit/*").split("\n")) {
+    if (tag) known.add(tag.replace(/^unit\/(.*)\/v/, "$1@"));
   }
   const errors = [];
   for (const value of yanked) {

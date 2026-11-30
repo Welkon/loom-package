@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.26.0
+
+- Retire the `pir` operator. `operators/pir` is gone and
+  `pir@0.1.0` is recorded in `yanked`, so the version stays in index and tarball
+  history while `loom add pir` no longer installs it. The unit had no consumers
+  and no `requires` edge in the catalog.
+- `yank.mjs --check` accepts a yanked entry whose unit left the manifest, as long
+  as its `unit/<id>/v<version>` tag still exists.
+
 ## 0.25.0
 
 - Add `docs/ports.md`: every `*_port_t` struct and its functions, generated

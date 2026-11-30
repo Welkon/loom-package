@@ -19,7 +19,7 @@ loom.json    unit index
 loom.lock    pinned catalog commit and per-unit SHA-256
 ```
 
-The catalog currently contains fifty-nine units.
+The catalog currently contains fifty-eight units.
 
 Operators:
 
@@ -45,7 +45,6 @@ Operators:
 - `operators/biquad` — Q15 direct-form I biquad.
 - `operators/fir` — Q15 finite-impulse-response filter.
 - `operators/modbus-rtu` — Modbus RTU frame builder and parser.
-- `operators/pir` — PIR motion signal chain.
 
 Drivers:
 

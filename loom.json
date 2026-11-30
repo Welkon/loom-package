@@ -1264,29 +1264,6 @@
       }
     },
     {
-      "id": "pir",
-      "kind": "operator",
-      "version": "0.1.0",
-      "path": "operators/pir",
-      "tags": [
-        "motion",
-        "pir",
-        "filter"
-      ],
-      "summary": "PIR motion detector signal chain for sampled pyroelectric data.",
-      "applications": [
-        "raw PIR front end",
-        "battery motion sensor",
-        "warm-up and output lock"
-      ],
-      "compatibility": {
-        "language": "c99",
-        "alloc": false,
-        "float": false,
-        "blocking": false
-      }
-    },
-    {
       "id": "scd4x",
       "kind": "driver",
       "version": "0.1.0",
@@ -1334,6 +1311,8 @@
       }
     }
   ],
-  "version": "0.25.0",
-  "yanked": []
+  "version": "0.26.0",
+  "yanked": [
+    "pir@0.1.0"
+  ]
 }
