@@ -5,7 +5,7 @@ Delay a binary state change until the input has stayed stable long enough.
 ## Application scenarios
 
 - A mechanical key or limit switch bounces for a few milliseconds.
-- A PIR output or presence pin has short glitches.
+- A pyroelectric output or presence pin has short glitches.
 - A reed switch chatters at the edge of its actuation range.
 
 ## Contract

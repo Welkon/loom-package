@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.27.0
+
+- Reword the pyroelectric use cases so the catalog no longer names PIR as a
+  feature of another unit: `median` 0.2.1, `trimmed-mean` 0.1.1, and `debounce`
+  0.1.1. The only remaining mention is the retirement record in `yanked`.
+
 ## 0.26.0
 
 - Retire the `pir` operator. `operators/pir` is gone, `loom add pir` reports

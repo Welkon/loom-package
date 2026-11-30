@@ -28,7 +28,7 @@
     {
       "id": "median",
       "kind": "operator",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "path": "operators/filters/median",
       "tags": [
         "filter",
@@ -36,7 +36,7 @@
       ],
       "summary": "Remove impulses with an N-sample median.",
       "applications": [
-        "PIR impulses",
+        "Pyroelectric impulses",
         "ADC spikes",
         "key bounce"
       ],
@@ -94,7 +94,7 @@
     {
       "id": "trimmed-mean",
       "kind": "operator",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "operators/filters/trimmed-mean",
       "tags": [
         "filter",
@@ -102,7 +102,7 @@
       ],
       "summary": "Average a batch after dropping the minimum and maximum.",
       "applications": [
-        "PIR 6-sample batch",
+        "Pyroelectric 6-sample batch",
         "ADC burst with spikes",
         "sensor batch"
       ],
@@ -116,7 +116,7 @@
     {
       "id": "debounce",
       "kind": "operator",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "path": "operators/debounce",
       "tags": [
         "filter",
@@ -126,7 +126,7 @@
       "applications": [
         "key",
         "limit switch",
-        "PIR digital output"
+        "Pyroelectric digital output"
       ],
       "compatibility": {
         "language": "c99",
@@ -1311,7 +1311,7 @@
       }
     }
   ],
-  "version": "0.26.0",
+  "version": "0.27.0",
   "yanked": [
     "pir@0.1.0"
   ]

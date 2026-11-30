@@ -4,7 +4,7 @@ Return the median of the last N samples.
 
 ## Application scenarios
 
-- PIR or ADC samples contain isolated impulses.
+- Pyroelectric or ADC samples contain isolated impulses.
 - A key or limit switch produces contact bounce.
 - A battery reading is disturbed by a load pulse.
 

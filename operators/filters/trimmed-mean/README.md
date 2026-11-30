@@ -4,7 +4,7 @@ Average a batch after dropping one minimum and one maximum.
 
 ## Application scenarios
 
-- PIR acquisition uses a 6-sample batch; one bad sample must not move the result.
+- Pyroelectric acquisition uses a 6-sample batch; one bad sample must not move the result.
 - An ADC burst contains a spike from a switching load.
 - A sensor batch has one stuck or saturated reading.
 
@@ -44,5 +44,5 @@ uint16_t value = trimmed_mean(batch, 6);
 
 ## Verification
 
-`make test` covers the 6-sample PIR batch, 3-sample minimum, duplicates, and invalid counts.
+`make test` covers the 6-sample pyroelectric batch, 3-sample minimum, duplicates, and invalid counts.
 Behavior reference: a production trimmed-mean filter; this implementation is original.
