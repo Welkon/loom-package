@@ -51,6 +51,12 @@ fs.writeFileSync(path.join(out, "config.json"), JSON.stringify({
   dl: "tarballs/{id}-{version}.tar.gz",
   "auth-required": false,
 }, null, 2) + "\n");
+// GitHub Pages reads the custom domain from this file in the published tree.
+// It is opt-in: without site/CNAME the site stays on the project path.
+const cname = path.join(root, "site/CNAME");
+if (fs.existsSync(cname)) {
+  fs.copyFileSync(cname, path.join(out, "CNAME"));
+}
 for (const [relative, content] of registry.index) {
   const file = path.join(out, relative);
   fs.mkdirSync(path.dirname(file), {recursive: true});
