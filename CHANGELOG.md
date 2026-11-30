@@ -2,10 +2,10 @@
 
 ## 0.26.0
 
-- Retire the `pir` operator. `operators/pir` is gone and
-  `pir@0.1.0` is recorded in `yanked`, so the version stays in index and tarball
-  history while `loom add pir` no longer installs it. The unit had no consumers
-  and no `requires` edge in the catalog.
+- Retire the `pir` operator. `operators/pir` is gone, `loom add pir` reports
+  `unknown_loom_unit`, and `pir@0.1.0` is recorded in `yanked`. The tag
+  `unit/pir/v0.1.0` keeps the source recoverable; the generated index and site
+  no longer list the unit. Nothing in the catalog requires it.
 - `yank.mjs --check` accepts a yanked entry whose unit left the manifest, as long
   as its `unit/<id>/v<version>` tag still exists.
 
