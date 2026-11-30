@@ -10,36 +10,26 @@ node site/build.mjs
 
 Deploy `site/dist` to any static host.
 
-## Deploy paths
+## Deploy
 
-Two hosts can serve `site/dist`. Pages is canonical and needs no secret; the
-Cloudflare Worker serves the vanity domain.
+There is one publisher: `.github/workflows/pages.yml` builds `site/dist` and
+deploys it to GitHub Pages on every push that touches the site or the catalog.
+It uses the repository token, so no secret is involved and nothing rotates.
 
-| Host | Workflow | Credential |
-| --- | --- | --- |
-| `welkon.github.io/loom-package` | `pages.yml` | repository token |
-| `loom.pcbsmt.me` (Worker `loom`) | `site.yml` | `CLOUDFLARE_API_TOKEN` |
+Two hostnames serve the same deployment:
 
-`site.yml` verifies the token against `/user/tokens/verify` and skips with a
-warning when it is stale, so an expired secret does not redden `main`. The
-Worker then keeps its last deployed content while Pages stays current; check
-both `index.json` files when they disagree.
+| URL | Notes |
+| --- | --- |
+| `https://loom.pcbsmt.me` | custom domain, set from `site/CNAME` |
+| `https://welkon.github.io/loom-package` | project path, always available |
 
-A token for CI needs **Workers Scripts: Edit** on account
-`80857f4ead88b4e7dbddc1176d8f3350`:
+`site/CNAME` is what gives the custom domain to Pages; `build.mjs` copies it
+into `dist/` when it exists. Without it the site stays on the project path only.
 
-```sh
-printf '%s' '<token>' | gh secret set CLOUDFLARE_API_TOKEN -R Welkon/loom-package
-gh workflow run site.yml -R Welkon/loom-package
-```
-
-A person can deploy without an API token:
-
-```sh
-cd site
-npx wrangler login      # once; stores an OAuth session
-npx wrangler deploy
-```
+The Cloudflare Worker `loom` was retired in favour of Pages: its custom domain
+was detached, `wrangler.toml` and the `site.yml` deploy job are gone, and no
+`CLOUDFLARE_API_TOKEN` is needed. If the Worker is ever wanted again, it has to
+take the hostname back from Pages first.
 
 ## GitHub Pages (primary)
 
