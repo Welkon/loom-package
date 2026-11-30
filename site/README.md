@@ -10,6 +10,37 @@ node site/build.mjs
 
 Deploy `site/dist` to any static host.
 
+## Deploy paths
+
+Two hosts can serve `site/dist`. Pages is canonical and needs no secret; the
+Cloudflare Worker serves the vanity domain.
+
+| Host | Workflow | Credential |
+| --- | --- | --- |
+| `welkon.github.io/loom-package` | `pages.yml` | repository token |
+| `loom.pcbsmt.me` (Worker `loom`) | `site.yml` | `CLOUDFLARE_API_TOKEN` |
+
+`site.yml` verifies the token against `/user/tokens/verify` and skips with a
+warning when it is stale, so an expired secret does not redden `main`. The
+Worker then keeps its last deployed content while Pages stays current; check
+both `index.json` files when they disagree.
+
+A token for CI needs **Workers Scripts: Edit** on account
+`80857f4ead88b4e7dbddc1176d8f3350`:
+
+```sh
+printf '%s' '<token>' | gh secret set CLOUDFLARE_API_TOKEN -R Welkon/loom-package
+gh workflow run site.yml -R Welkon/loom-package
+```
+
+A person can deploy without an API token:
+
+```sh
+cd site
+npx wrangler login      # once; stores an OAuth session
+npx wrangler deploy
+```
+
 ## GitHub Pages (primary)
 
 `.github/workflows/pages.yml` publishes `site/dist` to GitHub Pages on every
