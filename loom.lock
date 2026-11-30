@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "source": "https://github.com/Welkon/loom-package.git",
-  "ref": "v0.25.0",
-  "commit": "a2b2afde4ec84f53952a82a1bf9c79a634005d06",
+  "ref": "v0.26.0",
+  "commit": "d0d2a81f83f387477283d294faca2fea5173b2b6",
   "units": {
     "adc-sampler": {
       "version": "0.1.0",
@@ -183,10 +183,6 @@
     "pid": {
       "version": "0.1.0",
       "sha256": "097a5e3ac914d916043bbf74e548de983eb5858bf2d805b93cd9c9c10a77023b"
-    },
-    "pir": {
-      "version": "0.1.0",
-      "sha256": "b474131a416938f148abca1c71b0cbe251bb41de957a75697285fb07e154de4b"
     },
     "ring-buffer": {
       "version": "0.1.0",
