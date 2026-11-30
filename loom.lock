@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "source": "https://github.com/Welkon/loom-package.git",
-  "ref": "v0.26.0",
-  "commit": "d0d2a81f83f387477283d294faca2fea5173b2b6",
+  "ref": "v0.27.0",
+  "commit": "54a47df88c20c3f1e6017f82d2bf17544d078d06",
   "units": {
     "adc-sampler": {
       "version": "0.1.0",
@@ -53,8 +53,8 @@
       "sha256": "26d806600fae9028530b1dc03f58d8e3a2dfa5fe15877a323382e6d3f6b50402"
     },
     "debounce": {
-      "version": "0.1.0",
-      "sha256": "c48707cefbf138fae65b9e04f240039a6584f53ce8e773c2c03daabbf1858057"
+      "version": "0.1.1",
+      "sha256": "91303383d3a84a20452f7ea216102de9a62142971cbbe38bc2e4d4c6e762b65b"
     },
     "dht": {
       "version": "0.1.0",
@@ -149,8 +149,8 @@
       "sha256": "478965267a6cdbf9a6db3c78a889026bc9c7035ca9846dbdf5175cb623f763d0"
     },
     "median": {
-      "version": "0.2.0",
-      "sha256": "a661b84dea55170dc795c71ecbe38ac270b9765af8e3b5545f0f7c2d3db8d636"
+      "version": "0.2.1",
+      "sha256": "dbe18723a7247336beba87c199e0342a6d7940f86909a24b62e260ac1572332d"
     },
     "mfrc522": {
       "version": "0.1.0",
@@ -221,8 +221,8 @@
       "sha256": "c0e5e2cd8e9520047c9521d9fe168bc190bd70912e60154fc734c8d07c58f7ff"
     },
     "trimmed-mean": {
-      "version": "0.1.0",
-      "sha256": "659dbd7ace6e0ce05de6a7c7a1630c1deb99f43a8a63986a57f3a6c543312986"
+      "version": "0.1.1",
+      "sha256": "3d254eacea1becb4307a9f5582dc73d9d16bde353d3d22df8adec76cb76e04c6"
     },
     "uart": {
       "version": "0.1.0",
